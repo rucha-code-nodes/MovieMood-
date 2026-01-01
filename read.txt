@@ -1,0 +1,9 @@
+1] EPOCH MEANS CHECKING ONE FILE END TO END , AS EPOCH INCREASES , CHANCES OF ACCURACY INCREASES
+
+2] Pre-trained Models: XML[.xml] files for pre-trained models (like Haar Cascade classifiers for face detection in OpenCV) are typically downloaded 
+from external sources and used directly. These files are not generated automatically; you need to download or provide them yourself.
+
+3] .h5 FILE IS AUTOMATICALLY CREATED FROM when running trainmodel.py . This file contains the architecture, weights, and training configuration 
+of the model.
+model.save('path_to_file/model.h5')
+
